@@ -18,6 +18,9 @@ Use for the task in the description. For example: Review whether this new parser
 3. Compare required evidence to the work the skill claims to gate.
 4. Inspect simple and edge-case examples for realistic input and output shape.
 5. Check handling of missing evidence and the data/action risks actually present in the workflow.
+   For graders, require generated reports, runs and evaluation artifacts outside
+   the target repository. Keep packaging checks separate from behavioral claims;
+   require observed traces before claiming better agent outcomes.
 6. Recommend accept, revise, merge with another skill, or reject.
 
 ## Evidence

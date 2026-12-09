@@ -32,6 +32,11 @@
   },
   "skills": [
     {
+      "name": "operational-recovery",
+      "path": "skills/operational-recovery/SKILL.md",
+      "purpose": "Reconcile uncertain side effects and recover partial state without unsafe retries."
+    },
+    {
       "name": "problem-framing",
       "path": "skills/problem-framing/SKILL.md",
       "purpose": "Define the real problem before implementation."

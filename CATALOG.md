@@ -36,6 +36,7 @@ Search phrases this repo is intended to answer:
 | `skill-deprecation-review` | Codex, Claude, Gemini | Decide whether stale or overlapping skills should be kept, merged, renamed, archived, or deleted. |
 | `agent-security-boundary` | Codex, Claude, Gemini | Review security boundaries for tool-using agent skills and workflows. |
 | `docs-claim-audit` | Codex, Claude, Gemini | Verify documentation claims against repository evidence. |
+| `operational-recovery` | Codex, Claude, Gemini | Reconcile uncertain side effects and recover partial state without unsafe retries. |
 
 ## Hooks
 
