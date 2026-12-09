@@ -1,0 +1,12 @@
+{
+  "use": [
+    {"request": "Define how we will know whether the onboarding change helps users.", "reason": "The outcome, baseline and decision rule are not yet defined."},
+    {"request": "Evaluate whether fewer clicks after our redesign prove improvement.", "reason": "A proxy metric needs outcome and guardrail interpretation."},
+    {"request": "Plan a comparison for a performance optimization without a reliable baseline.", "reason": "A comparable baseline and evidence sufficiency rule are required."}
+  ],
+  "skip": [
+    {"request": "Implement the exact unit assertion already specified for duplicate events.", "reason": "Use failing-test-first; the invariant is already defined."},
+    {"request": "Add a chart of the existing metric without changing its definition.", "reason": "Display implementation alone is not measurement design."},
+    {"request": "List assumptions about our deployment topology.", "reason": "Use assumption-audit for non-measurement assumptions."}
+  ]
+}
