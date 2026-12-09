@@ -27,7 +27,7 @@ def test_alert_reconciles_json(tmp_path, conclusion, existing, expected):
     script = textwrap.dedent(workflow.split("        run: |\n", 1)[1])
     cli = tmp_path / "gh"
     cli.write_text(
-        f"#!{sys.executable}\n"
+        f"#!{Path(sys.executable).resolve()}\n"
         + textwrap.dedent('''\
         import json, os, sys
         args = sys.argv[1:]

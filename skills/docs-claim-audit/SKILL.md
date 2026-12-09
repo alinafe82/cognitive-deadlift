@@ -15,6 +15,8 @@ Use for the task in the description. For example: Check the README claim that al
 
 1. Extract each factual claim from the changed text.
 2. Trace each claim to a repo artifact or command output.
+   Match its source version, scope and observation date. A newly retrieved old
+   result cannot prove a current build, approval, live deployment or recovery.
 3. Mark claims as supported, unsupported, overstated, or explicitly limited.
 4. Replace unsupported claims with factual wording or limitation language.
 5. Run the relevant doc or slop checks when changing public docs.

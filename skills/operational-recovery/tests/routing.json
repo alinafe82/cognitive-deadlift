@@ -1,0 +1,10 @@
+{
+  "use": [
+    {"request": "A notification timed out after POST; decide whether it is safe to retry.", "reason": "An uncertain side effect requires receipt reconciliation."},
+    {"request": "Recover a partially written publication journal whose approval expired.", "reason": "Partial state and expired authority need separate recovery decisions."}
+  ],
+  "skip": [
+    {"request": "Debug a failing parser unit test with no external writes.", "reason": "Use debugging-lab-notebook or failing-test-first; no ambiguous side effect."},
+    {"request": "Review permissions for a proposed agent integration.", "reason": "Use agent-security-boundary for design review, not incident recovery."}
+  ]
+}

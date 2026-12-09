@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Add operational-recovery for ambiguous side effects, partial writes and expired authority.
+- Require isolated grading artifacts and distinguish packaging from behavioral evidence.
+- Check source, scope and date before accepting documentation claims.
+
 ## 0.1.0
 
 - Initial Cognitive Deadlift repo.
