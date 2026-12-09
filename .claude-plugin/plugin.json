@@ -10,6 +10,8 @@
   "repository": "https://github.com/alinafe82/cognitive-deadlift",
   "license": "MIT AND CC-BY-NC-SA-4.0",
   "skills": [
+    "./skills/data-migration-review",
+    "./skills/outcome-measurement",
     "./skills/operational-recovery",
     "./skills/problem-framing",
     "./skills/assumption-audit",

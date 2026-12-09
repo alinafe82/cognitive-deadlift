@@ -32,6 +32,16 @@
   },
   "skills": [
     {
+      "name": "data-migration-review",
+      "path": "skills/data-migration-review/SKILL.md",
+      "purpose": "Review staged data transitions, compatibility, cutover and recovery evidence."
+    },
+    {
+      "name": "outcome-measurement",
+      "path": "skills/outcome-measurement/SKILL.md",
+      "purpose": "Define outcome metrics, baselines, guardrails and evidence-based decision rules."
+    },
+    {
       "name": "operational-recovery",
       "path": "skills/operational-recovery/SKILL.md",
       "purpose": "Reconcile uncertain side effects and recover partial state without unsafe retries."

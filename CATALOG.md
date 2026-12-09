@@ -15,6 +15,8 @@ Search phrases this repo is intended to answer:
 
 | Skill | Works With | Purpose |
 | --- | --- | --- |
+| `data-migration-review` | Codex, Claude, Gemini | Review staged data transitions, compatibility, cutover and recovery evidence. |
+| `outcome-measurement` | Codex, Claude, Gemini | Define outcome metrics, baselines, guardrails and evidence-based decision rules. |
 | `problem-framing` | Codex, Claude, Gemini | Define the real problem before implementation. |
 | `assumption-audit` | Codex, Claude, Gemini | Surface and challenge hidden assumptions. |
 | `alternatives-before-code` | Codex, Claude, Gemini | Compare solution paths before writing code. |

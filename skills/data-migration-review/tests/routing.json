@@ -1,0 +1,12 @@
+{
+  "use": [
+    {"request": "Review a schema rename before our rolling deployment.", "reason": "Old and new consumers need staged compatibility proof."},
+    {"request": "Check whether this resumable backfill can duplicate or miss records.", "reason": "Persisted-data transition invariants and restart behavior are in scope."},
+    {"request": "Assess cutover and restore evidence before moving a ledger to another database.", "reason": "A planned data move needs invariant and recovery review."}
+  ],
+  "skip": [
+    {"request": "Our migration crashed after partial writes; reconcile the current state.", "reason": "Use operational-recovery for an active partial-completion incident."},
+    {"request": "Review a new service account permission without changing any records.", "reason": "Use agent-security-boundary for access-only changes."},
+    {"request": "Tune a read-only query without changing stored data or its contract.", "reason": "Query performance alone is not a data transition."}
+  ]
+}
